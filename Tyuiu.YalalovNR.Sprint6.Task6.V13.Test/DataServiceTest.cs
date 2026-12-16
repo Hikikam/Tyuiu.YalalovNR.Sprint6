@@ -1,12 +1,11 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System.IO;
-using tyuiu.cources.programming.interfaces.Sprint6;
 using Tyuiu.YalalovNR.Sprint6.Task6.V13.Lib;
 
 namespace Tyuiu.YalalovNR.Sprint6.Task6.V13.Test
 {
     [TestClass]
-    public sealed class DataService
+    public sealed class DataServiceTest
     {
         [TestMethod]
         public void ValidCollectTextFromFile()
